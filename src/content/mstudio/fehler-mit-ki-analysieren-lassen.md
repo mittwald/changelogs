@@ -2,7 +2,7 @@
 title: Fehler mit KI analysieren lassen
 date: 2026-12-04
 ---
-Ein Cronjob schlägt fehl, ein Container startet nicht oder ein App-Update bricht ab, und im Log stehen hunderte Zeilen, von denen nur eine wirklich zählt. Diese Zeile zu finden und zu verstehen, kostet oft mehr Zeit als die eigentliche Lösung. Dabei hilft dir jetzt an drei Stellen im mStudio eine KI-Analyse.
+Ein Cronjob schlägt fehl, ein Container startet nicht oder ein App-Update bricht ab, und im Log stehen hunderte Zeilen, von denen nur eine wirklich zählt. Diese Zeile zu finden und zu verstehen, kostet oft mehr Zeit als die eigentliche Lösung. Dabei hilft dir jetzt an 3 Stellen im mStudio eine KI-Analyse.
 
 - **Cronjobs:** Bei einer fehlgeschlagenen Ausführung findest du in der Historie die AI-Log-Analyse. Diese Funktion gibt es schon eine Weile, inzwischen antwortet sie auch auf Englisch, wenn dein mStudio auf Englisch eingestellt ist.
 - **Container:** In den Logs eines Containers startest du die Analyse mit **Mit AI analysieren**.
