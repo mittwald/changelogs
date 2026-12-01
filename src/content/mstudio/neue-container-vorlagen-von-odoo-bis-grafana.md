@@ -33,8 +33,8 @@ Seit unserer letzten Vorlagen-Runde im August ist der Katalog im Container Hosti
 
 - [**SearXNG**](https://searxng.org): private Metasuche
 - [**Enclosed**](https://enclosed.cc): Notizen und Dateien Ende-zu-Ende-verschlüsselt teilen
-- [**OpenClaw**](https://openclaw.ai): selbst gehosteter KI-Agent mit Messenger-Anbindung
+- [**OpenClaw**](https://openclaw.ai): selbst betriebener KI-Agent mit Messenger-Anbindung
 
-Dazu kommen vier neue Bausteine, die du in einen bestehenden Stack einfügst: [Valkey](https://valkey.io) als Redis-kompatibler Speicher, [ClickHouse](https://clickhouse.com) für Analysen, [Weaviate](https://weaviate.io) als Vektordatenbank und der [Tideways](https://tideways.com)-Daemon für das Profiling deiner PHP-Anwendungen.
+Dazu kommen 4 neue Bausteine, die du in einen bestehenden Stack einfügst: [Valkey](https://valkey.io) als Redis-kompatibler Speicher, [ClickHouse](https://clickhouse.com) für Analysen, [Weaviate](https://weaviate.io) als Vektordatenbank und der [Tideways](https://tideways.com)-Daemon für das Profiling deiner PHP-Anwendungen.
 
 **Mach mit:** Alle Vorlagen pflegen wir öffentlich im Repository [mittwald/container-templates](https://github.com/mittwald/container-templates/), und mehrere der neuen kamen als Pull Request von außen. neofire Core hat zum Beispiel der Hersteller selbst beigesteuert. Wie eine Vorlage aufgebaut ist und wie du sie aus einem laufenden Stack ableitest, steht im [README](https://github.com/mittwald/container-templates/#readme). Du betreibst eine Software, die hier fehlt, oder hast sie selbst entwickelt? Schick uns einen Pull Request. Wenn du nur eine Idee hast, reicht auch ein [Issue](https://github.com/mittwald/container-templates/issues).
