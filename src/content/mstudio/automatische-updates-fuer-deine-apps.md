@@ -2,7 +2,7 @@
 title: Automatische Updates für deine Apps
 date: 2026-12-01
 ---
-Ab sofort hält das mStudio deine Apps auf Wunsch selbst aktuell. Wenn du viele Kundenprojekte betreust, kennst du das: Ein neues WordPress- oder TYPO3-Release erscheint, und du klickst dich durch zwanzig Installationen, damit eine Sicherheitslücke nicht länger offen bleibt als nötig. Diese Routine nehmen wir dir jetzt ab.
+Ab sofort hält das mStudio deine Apps auf Wunsch selbst aktuell. Wenn du viele Kundenprojekte betreust, kennst du das: Ein neues WordPress- oder TYPO3-Release erscheint, und du klickst dich durch 20 Installationen, damit eine Sicherheitslücke nicht länger offen bleibt als nötig. Diese Routine nehmen wir dir jetzt ab.
 
 Du aktivierst die automatischen Updates an jeder App unter **Automatische Updates**. Für viele Apps auf einmal nutzt du in der App-Liste den Button **Automatische Updates aktivieren**, für ein Projekt oder projektübergreifend für alle deine Apps. In der Liste zeigen dir Badges, wo die Updates aktiv sind und wo noch ein Update ansteht, das du selbst starten musst.
 
