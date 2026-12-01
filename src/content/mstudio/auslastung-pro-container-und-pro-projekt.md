@@ -4,7 +4,7 @@ date: 2026-12-03
 ---
 Wenn dein Projekt an die Grenze von vCPU oder RAM stößt, war bisher nur zu sehen, dass es knapp wird, aber nicht, wer dafür verantwortlich ist. Jetzt zeigt dir das mStudio genau das: Im Projekt unter **vCPU & RAM** schlüsseln wir die Auslastung nach Containern auf.
 
-Die Diagramme heben die drei Container mit der höchsten CPU- und die drei mit der höchsten RAM-Last hervor, den Rest fassen wir als „Weitere Container“ zusammen. Darunter findest du eine Tabelle mit allen Containern, gruppiert nach Stack, jeweils mit Durchschnitt und Spitze für CPU und RAM. So erkennst du auf einen Blick, ob der Suchindex, der Worker oder doch die Datenbank gerade den Speicher frisst, und kannst gezielt eingreifen, statt auf Verdacht den Tarif zu erhöhen.
+Die Diagramme heben die 3 Container mit der höchsten CPU- und die 3 mit der höchsten RAM-Last hervor, den Rest fassen wir als „Weitere Container“ zusammen. Darunter findest du eine Tabelle mit allen Containern, gruppiert nach Stack, jeweils mit Durchschnitt und Spitze für CPU und RAM. So erkennst du auf einen Blick, ob der Suchindex, der Worker oder doch die Datenbank gerade den Speicher frisst, und kannst gezielt eingreifen, statt auf Verdacht den Tarif zu erhöhen.
 
 Dasselbe gibt es eine Ebene höher: In der Auslastung deines Servers siehst du jetzt, welche Projekte wie viel vCPU und RAM verbrauchen.
 
