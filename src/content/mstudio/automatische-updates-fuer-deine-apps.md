@@ -18,4 +18,4 @@ Die Updates laufen jeweils direkt im Anschluss an ein System-Backup deines Proje
 
 Gut zu wissen: Steht beim Aktivieren schon ein Update an, installieren wir es sofort, und zwar ohne vorheriges Backup. Leg in diesem Fall vorher selbst eins an. Neue Versionen rollen wir nach und nach aus. Wenn es dir zu langsam geht, startest du ein Update mit **Jetzt aktualisieren** einfach selbst.
 
-Für welche Software wünschst du dir einen größeren automatischen Bereich? [Sag es uns auf GitHub.](https://github.com/mittwald/feature-requests/issues)
+Wie klappen die automatischen Updates bei dir, und was fehlt dir noch? [Erzähl es uns auf GitHub.](https://github.com/mittwald/feature-requests/issues)
