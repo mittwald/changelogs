@@ -1,6 +1,6 @@
 ---
 title: Automatische Updates für deine Apps
-date: 2026-12-03
+date: 2026-12-04
 ---
 Ab sofort hält das mStudio deine Apps auf Wunsch selbst aktuell. Wenn du viele Kundenprojekte betreust, kennst du das: Ein neues WordPress- oder TYPO3-Release erscheint, und du klickst dich durch 20 Installationen, damit eine Sicherheitslücke nicht länger offen bleibt als nötig. Diese Routine nehmen wir dir jetzt ab.
 
