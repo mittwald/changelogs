@@ -1,6 +1,6 @@
 ---
 title: Neue Container-Vorlagen von Odoo bis Grafana
-date: 2026-12-07
+date: 2026-12-18
 ---
 Seit unserer letzten Vorlagen-Runde im August ist der Katalog im Container Hosting von 55 auf 80 Vorlagen gewachsen. Ein Großteil davon kam im November auf einen Schlag dazu. Hier ist der Überblick, was du jetzt mit wenigen Klicks installieren kannst.
 
