@@ -1,6 +1,6 @@
 ---
 title: Fehler mit KI analysieren lassen
-date: 2026-12-04
+date: 2026-12-16
 ---
 Ein Cronjob schlägt fehl, ein Container startet nicht oder ein App-Update bricht ab, und im Log stehen hunderte Zeilen, von denen nur eine wirklich zählt. Diese Zeile zu finden und zu verstehen, kostet oft mehr Zeit als die eigentliche Lösung. Dabei hilft dir jetzt an 3 Stellen im mStudio eine KI-Analyse.
 
