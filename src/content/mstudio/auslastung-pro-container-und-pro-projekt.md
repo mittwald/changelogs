@@ -1,6 +1,6 @@
 ---
 title: Auslastung pro Container und pro Projekt
-date: 2026-12-03
+date: 2026-12-14
 ---
 Wenn dein Projekt an die Grenze von vCPU oder RAM stößt, war bisher nur zu sehen, dass es knapp wird, aber nicht, wer dafür verantwortlich ist. Jetzt zeigt dir das mStudio genau das: Im Projekt unter **vCPU & RAM** schlüsseln wir die Auslastung nach Containern auf.
 
