@@ -10,8 +10,8 @@ Im AI-Hosting steht ab sofort cohere-transcribe-2.0 bereit. Es löst cohere-tran
 - Aufnahmen bis 95 Minuten und 25 MB pro Anfrage
 - Gleicher Preis, gleiche Parameter, gleiche Antwortformate
 
-Bestehende Integrationen laufen ohne Änderung weiter: Anfragen an `cohere-transcribe-03-2026` landen automatisch bei cohere-transcribe-2.0. Den Modellnamen könnt ihr umstellen, wann es euch passt.\
-\
-Das Modell ist in der Testphase. Verhalten und Funktionsumfang können sich noch ändern. Für den Produktivbetrieb empfehlen wir Modelle mit dem Status Stable oder LTS.\
-\
+Bestehende Integrationen laufen ohne Änderung weiter: Anfragen an `cohere-transcribe-03-2026` landen automatisch bei cohere-transcribe-2.0. Den Modellnamen könnt ihr umstellen, wann es euch passt.
+
+Das Modell ist in der Testphase. Verhalten und Funktionsumfang können sich noch ändern. Für den Produktivbetrieb empfehlen wir Modelle mit dem Status Stable oder LTS.
+
 Details, Messwerte je Sprache und Codebeispiele: [https://developer.mittwald.de/de/docs/v2/platform/aihosting/models/cohere-transcribe-2-0](https://developer.mittwald.de/de/docs/v2/platform/aihosting/models/cohere-transcribe-2-0)
