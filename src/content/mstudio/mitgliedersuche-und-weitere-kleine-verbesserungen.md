@@ -1,6 +1,6 @@
 ---
 title: Mitgliedersuche und weitere kleine Verbesserungen
-date: 2026-12-08
+date: 2026-12-22
 ---
 In den letzten Monaten haben wir an vielen kleinen Stellen geschliffen. Einzeln ist keine davon einen eigenen Eintrag wert, zusammen sparen sie dir im Alltag einiges an Klicks und Rätselraten.
 
