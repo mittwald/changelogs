@@ -4,7 +4,7 @@ date: 2026-12-22
 ---
 In den letzten Monaten haben wir an vielen kleinen Stellen geschliffen, die dir im Alltag Klicks und Rätselraten sparen.
 
-* **Mitglieder durchsuchen:** Die Mitgliederlisten von Organisation und Projekt haben ein Suchfeld für Namen und, sofern du sie sehen darfst, E-Mail-Adressen.
+* **Mitglieder durchsuchen und erkennen:** Die Mitgliederlisten von Organisation und Projekt haben ein Suchfeld für Namen und E-Mail-Adressen und zeigen die Adresse hinter der Rolle an, sofern du sie sehen darfst.
 * **Cluster und ausgehende IP-Adressen:** Das Dashboard von Server und Projekt zeigt, in welchem Cluster dein Projekt läuft und mit welchen IP-Adressen es nach außen verbindet.
 * **Einladungen ohne Konto:** Wer noch kein mStudio-Konto hat, erfährt das direkt in der Einladungs-Mail.
 * **SFTP-Zugangsdaten an der App:** Neben den SSH-Zugangsdaten stehen jetzt auch Port und Pfad für SFTP.
