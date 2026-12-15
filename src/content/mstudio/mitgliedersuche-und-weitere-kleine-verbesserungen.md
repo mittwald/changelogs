@@ -9,7 +9,7 @@ In den letzten Monaten haben wir an vielen kleinen Stellen geschliffen, die dir 
 * **Einladungen ohne Konto:** Wer noch kein mStudio-Konto hat, erfährt das direkt in der Einladungs-Mail.
 * **SFTP-Zugangsdaten an der App:** Neben den SSH-Zugangsdaten stehen jetzt auch Port und Pfad für SFTP.
 * **Container-Logs:** Neue Zeilen erscheinen schneller, ohne dass die Ansicht neu lädt.
-* **Eindeutige Container-Auswahl:** Wo du einen Container auswählst, etwa als Domainziel, steht jetzt der Stack dabei.
+* **Container eindeutig erkennen:** Wo du einen Container auswählst, etwa als Domainziel, und in der Liste deiner Cronjobs steht jetzt der Stack dabei.
 * **Stack löschen:** Vorher zeigen wir dir die Cronjobs, die davon betroffen sind.
 
 Dich bremst noch etwas aus? [Lass es uns auf GitHub wissen!](https://github.com/mittwald/feature-requests/issues)
