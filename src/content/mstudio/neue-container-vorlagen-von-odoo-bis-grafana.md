@@ -2,9 +2,9 @@
 title: Neue Container-Vorlagen von Odoo bis Grafana
 date: 2026-12-18
 ---
-Seit unserer letzten Vorlagen-Runde im August ist der Katalog im Container Hosting von 55 auf 80 Vorlagen gewachsen. Das kannst du jetzt mit wenigen Klicks installieren:
+Seit unserer letzten Vorlagen-Runde im August ist der Katalog im Container Hosting von 55 auf 81 Vorlagen gewachsen. Das kannst du jetzt mit wenigen Klicks installieren:
 
-- **Business und Team:** [Odoo](https://www.odoo.com), [Invoice Ninja](https://www.invoiceninja.com), [Kimai](https://www.kimai.org), [Solidtime](https://www.solidtime.io), [OpenProject](https://www.openproject.org), [Easy!Appointments](https://easyappointments.org), [Chatwoot](https://www.chatwoot.com), [Mautic](https://mautic.org), [NocoDB](https://nocodb.com), [Outline](https://www.getoutline.com) und [Wiki.js](https://js.wiki)
+- **Business und Team:** [Odoo](https://www.odoo.com), [Invoice Ninja](https://www.invoiceninja.com), [Kimai](https://www.kimai.org), [Solidtime](https://www.solidtime.io), [OpenProject](https://www.openproject.org), [Easy!Appointments](https://easyappointments.org), [Chatwoot](https://www.chatwoot.com), [Mautic](https://mautic.org), [NocoDB](https://nocodb.com), [Outline](https://www.getoutline.com), [Wiki.js](https://js.wiki) und [OpenTodo](https://open-todo.app)
 - **Websites und Shops:** [Kirby](https://getkirby.com), [Ghost](https://ghost.org), [neofire Core](https://www.neofire.de) und [OpenSEO](https://openseo.so)
 - **Monitoring:** [Grafana](https://grafana.com/oss/grafana/), [Checkmk](https://checkmk.com) und [GlitchTip](https://glitchtip.com)
 - **Privatsphäre und KI:** [SearXNG](https://searxng.org), [Enclosed](https://enclosed.cc), [OpenClaw](https://openclaw.ai) und [Hindsight](https://hindsight.ai)
