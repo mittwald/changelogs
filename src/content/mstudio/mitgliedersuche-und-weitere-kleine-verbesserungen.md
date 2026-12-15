@@ -9,6 +9,7 @@ In den letzten Monaten haben wir an vielen kleinen Stellen geschliffen, die dir 
 * **Einladungen ohne Konto:** Wer noch kein mStudio-Konto hat, erfährt das direkt in der Einladungs-Mail.
 * **SFTP-Zugangsdaten an der App:** Neben den SSH-Zugangsdaten stehen jetzt auch Port und Pfad für SFTP.
 * **Container-Logs:** Neue Zeilen erscheinen schneller, ohne dass die Ansicht neu lädt.
+* **CPU- und RAM-Limits:** Änderungen an den Limits eines Containers wirken wie die übrigen Einstellungen erst mit dem nächsten Recreate. So bestimmst du selbst, wann er neu startet.
 * **Container eindeutig erkennen:** Wo du einen Container auswählst, etwa als Domainziel, und in der Liste deiner Cronjobs steht jetzt der Stack dabei.
 * **Stack löschen:** Vorher zeigen wir dir die Cronjobs, die davon betroffen sind.
 
