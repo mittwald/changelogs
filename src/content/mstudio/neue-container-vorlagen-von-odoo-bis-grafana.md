@@ -10,4 +10,6 @@ Seit unserer letzten Vorlagen-Runde im August ist der Katalog im Container Hosti
 - **Privatsphäre und KI:** [SearXNG](https://searxng.org), [Enclosed](https://enclosed.cc), [OpenClaw](https://openclaw.ai) und [Hindsight](https://hindsight.ai)
 - **Bausteine für bestehende Stacks:** [Valkey](https://valkey.io), [ClickHouse](https://clickhouse.com), [Weaviate](https://weaviate.io) und der [Tideways](https://tideways.com)-Daemon
 
+Außerdem startet [Hermes Agent](https://hermesagent.com) jetzt die neue Web-Oberfläche statt des veralteten Dashboards, damit kannst du dich auch aus der Desktop-App Hermes Desktop verbinden. Wie du eine bestehende Installation umstellst, steht in diesem [Issue](https://github.com/mittwald/container-templates/issues/125).
+
 Alle Vorlagen pflegen wir öffentlich in [mittwald/container-templates](https://github.com/mittwald/container-templates/), neofire Core hat zum Beispiel der Hersteller selbst beigesteuert. Fehlt dir eine Software, schick uns einen Pull Request, wie das geht, steht im [README](https://github.com/mittwald/container-templates/#readme). Für eine Idee reicht auch ein [Issue](https://github.com/mittwald/container-templates/issues).
