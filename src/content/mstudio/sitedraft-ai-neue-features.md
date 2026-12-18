@@ -1,6 +1,6 @@
 ---
 title: 'sitedraft AI: Neue Features'
-date: 2026-12-10
+date: 2026-12-18
 ---
 sitedraft AI hat ein paar neue Funktionen bekommen. Der größte Schritt: Du kannst deine Website jetzt deutlich gezielter nach deinen eigenen Vorstellungen bauen lassen.
 
