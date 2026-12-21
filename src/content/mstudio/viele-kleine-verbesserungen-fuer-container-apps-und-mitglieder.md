@@ -1,5 +1,5 @@
 ---
-title: Mitgliedersuche und weitere kleine Verbesserungen
+title: Viele kleine Verbesserungen für Container, Apps und Mitglieder
 date: 2026-12-22
 ---
 In den letzten Monaten haben wir an vielen kleinen Stellen geschliffen, die dir im Alltag Klicks und Rätselraten sparen.
